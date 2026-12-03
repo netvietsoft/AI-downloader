@@ -10,10 +10,8 @@ const { createReelsRouter } = require('./reelsService');
 const app = express();
 const PORT = 3080;
 
-// Phục vụ frontend tĩnh (hỗ trợ cả khi chạy độc lập hoặc trong WWW)
-const publicDir = fs.existsSync(path.join(__dirname, 'public')) 
-    ? path.join(__dirname, 'public') 
-    : path.join(__dirname, '..', 'Frondend', 'public');
+// Phục vụ frontend tĩnh trong thư mục public/
+const publicDir = path.join(__dirname, 'public');
 
 if (fs.existsSync(publicDir)) {
     app.use(express.static(publicDir));

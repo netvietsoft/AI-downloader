@@ -1,0 +1,31 @@
+tích hợp firebase
+Tichs hợp Crashlytics
+Get Các Event 
+View_Home
+View_Progess
+View_Player
+View_Setting
+Click_private Vault
+Click_Search
+Click_Play_video
+Click_button_Download
+ad_clicked
+ad_dismissed
+ad_failed_to_load
+ad_impression
+ad_loaded
+ad_requested
+app_clear_data
+app_exception
+app_remove
+app_update
+first_open
+os_update
+paywall_cta_clicked
+paywall_plan_selected
+paywall_restore_clicked
+paywall_view
+premium_feature_used
+screen_view
+session_start
+settings_action_clicked

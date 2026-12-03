@@ -65,7 +65,11 @@ SOURCE/
 web/
 temp_manifest/
 ui*.xml
+dump*.xml
+*_dump.xml
 Firebase/
+hs_err_pid*.log
+replay_pid*.log
 
 # Operating System files
 Thumbs.db
